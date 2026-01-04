@@ -1157,7 +1157,7 @@ class Controller:
         input("press enter to land")
 
     def start_flight(self):
-        try:
+        try
             battery_thread = Thread(target=self.watch_battery, daemon=True)
             time.sleep(3)
             #c.takeoff()
@@ -1424,7 +1424,7 @@ if __name__ == "__main__":
     c.check_preflight()
     c.set_initial_yaw()
     c.voltage_threshold = MIN_CELL_VOLT * 2
-    #c.set_battery_cells()
+    c.set_battery_cells()
 
     set_point_thread = Thread(target=c.set_point_send)
     set_point_thread.start()
